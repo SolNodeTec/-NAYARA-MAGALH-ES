@@ -1,0 +1,6 @@
+{
+  "name": "Dra. Nayara Magalhães • Biomédica Esteta",
+  "description": "Site institucional da Dra. Nayara Magalhães - Biomédica Esteta Especialista em Estética Facial, Corporal e Capilar. Santana, São Paulo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
